@@ -1,0 +1,189 @@
+{
+  "name": "Rabbit-Spec Surge Icons",
+  "icons": [
+    {
+      "name": "AIGC",
+      "url": "https://raw.githubusercontent.com/xccverse/surge-icons/main/AIGC.png"
+    },
+    {
+      "name": "Apple Arcade",
+      "url": "https://raw.githubusercontent.com/xccverse/surge-icons/main/Apple_Arcade.png"
+    },
+    {
+      "name": "Bilibili",
+      "url": "https://raw.githubusercontent.com/xccverse/surge-icons/main/Bilibili.png"
+    },
+    {
+      "name": "ChatGPT",
+      "url": "https://raw.githubusercontent.com/xccverse/surge-icons/main/ChatGPT.png"
+    },
+    {
+      "name": "ChinaMedia",
+      "url": "https://raw.githubusercontent.com/xccverse/surge-icons/main/ChinaMedia.png"
+    },
+    {
+      "name": "ClashX",
+      "url": "https://raw.githubusercontent.com/xccverse/surge-icons/main/ClashX.png"
+    },
+    {
+      "name": "Clash Verge Dark",
+      "url": "https://raw.githubusercontent.com/xccverse/surge-icons/main/Clash_Verge_Dark.png"
+    },
+    {
+      "name": "Clash Verge Light",
+      "url": "https://raw.githubusercontent.com/xccverse/surge-icons/main/Clash_Verge_Light.png"
+    },
+    {
+      "name": "澳大利亚 Australia",
+      "url": "https://raw.githubusercontent.com/xccverse/surge-icons/main/Country-Australia.png"
+    },
+    {
+      "name": "中国 China",
+      "url": "https://raw.githubusercontent.com/xccverse/surge-icons/main/Country-China.png"
+    },
+    {
+      "name": "法国 France",
+      "url": "https://raw.githubusercontent.com/xccverse/surge-icons/main/Country-France.png"
+    },
+    {
+      "name": "德国 Germany",
+      "url": "https://raw.githubusercontent.com/xccverse/surge-icons/main/Country-Germany.png"
+    },
+    {
+      "name": "香港 Hong Kong",
+      "url": "https://raw.githubusercontent.com/xccverse/surge-icons/main/Country-Hong_Kong.png"
+    },
+    {
+      "name": "日本 Japan",
+      "url": "https://raw.githubusercontent.com/xccverse/surge-icons/main/Country-Japan.png"
+    },
+    {
+      "name": "新加坡 Singapore",
+      "url": "https://raw.githubusercontent.com/xccverse/surge-icons/main/Country-Singapore.png"
+    },
+    {
+      "name": "韩国 South Korea",
+      "url": "https://raw.githubusercontent.com/xccverse/surge-icons/main/Country-South_Korea.png"
+    },
+    {
+      "name": "英国 United Kingdom",
+      "url": "https://raw.githubusercontent.com/xccverse/surge-icons/main/Country-United_Kingdom.png"
+    },
+    {
+      "name": "美国 United States",
+      "url": "https://raw.githubusercontent.com/xccverse/surge-icons/main/Country-United_States.png"
+    },
+    {
+      "name": "Disney",
+      "url": "https://raw.githubusercontent.com/xccverse/surge-icons/main/Disney.png"
+    },
+    {
+      "name": "兜底 Final",
+      "url": "https://raw.githubusercontent.com/xccverse/surge-icons/main/Final.png"
+    },
+    {
+      "name": "游戏 Game",
+      "url": "https://raw.githubusercontent.com/xccverse/surge-icons/main/Game.png"
+    },
+    {
+      "name": "GlobalMedia",
+      "url": "https://raw.githubusercontent.com/xccverse/surge-icons/main/GlobalMedia.png"
+    },
+    {
+      "name": "Google",
+      "url": "https://raw.githubusercontent.com/xccverse/surge-icons/main/Google.png"
+    },
+    {
+      "name": "主页 Home",
+      "url": "https://raw.githubusercontent.com/xccverse/surge-icons/main/Home.png"
+    },
+    {
+      "name": "Instagram",
+      "url": "https://raw.githubusercontent.com/xccverse/surge-icons/main/Instagram.png"
+    },
+    {
+      "name": "Meta",
+      "url": "https://raw.githubusercontent.com/xccverse/surge-icons/main/Meta.png"
+    },
+    {
+      "name": "Microsoft",
+      "url": "https://raw.githubusercontent.com/xccverse/surge-icons/main/Microsoft.png"
+    },
+    {
+      "name": "Netflix",
+      "url": "https://raw.githubusercontent.com/xccverse/surge-icons/main/Netflix.png"
+    },
+    {
+      "name": "PayPal",
+      "url": "https://raw.githubusercontent.com/xccverse/surge-icons/main/PayPal.png"
+    },
+    {
+      "name": "Pokemon-Dratini",
+      "url": "https://raw.githubusercontent.com/xccverse/surge-icons/main/Pokemon-Dratini.png"
+    },
+    {
+      "name": "Pokemon-Mew",
+      "url": "https://raw.githubusercontent.com/xccverse/surge-icons/main/Pokemon-Mew.png"
+    },
+    {
+      "name": "Pokemon-Pikachu",
+      "url": "https://raw.githubusercontent.com/xccverse/surge-icons/main/Pokemon-Pikachu.png"
+    },
+    {
+      "name": "Pokemon-Togepi",
+      "url": "https://raw.githubusercontent.com/xccverse/surge-icons/main/Pokemon-Togepi.png"
+    },
+    {
+      "name": "Proxy-kendeji",
+      "url": "https://raw.githubusercontent.com/xccverse/surge-icons/main/Proxy-kendeji.png"
+    },
+    {
+      "name": "代理 Proxy",
+      "url": "https://raw.githubusercontent.com/xccverse/surge-icons/main/Proxy.png"
+    },
+    {
+      "name": "选择 Select",
+      "url": "https://raw.githubusercontent.com/xccverse/surge-icons/main/Select.png"
+    },
+    {
+      "name": "Shadowrocket",
+      "url": "https://raw.githubusercontent.com/xccverse/surge-icons/main/Shadowrocket.png"
+    },
+    {
+      "name": "Shadowrocket Dark",
+      "url": "https://raw.githubusercontent.com/xccverse/surge-icons/main/Shadowrocket_Dark.png"
+    },
+    {
+      "name": "Spotify",
+      "url": "https://raw.githubusercontent.com/xccverse/surge-icons/main/Spotify.png"
+    },
+    {
+      "name": "Surge",
+      "url": "https://raw.githubusercontent.com/xccverse/surge-icons/main/Surge.png"
+    },
+    {
+      "name": "Telegram",
+      "url": "https://raw.githubusercontent.com/xccverse/surge-icons/main/Telegram.png"
+    },
+    {
+      "name": "TikTok",
+      "url": "https://raw.githubusercontent.com/xccverse/surge-icons/main/TikTok.png"
+    },
+    {
+      "name": "WhatsApp",
+      "url": "https://raw.githubusercontent.com/xccverse/surge-icons/main/WhatsApp.png"
+    },
+    {
+      "name": "Windows",
+      "url": "https://raw.githubusercontent.com/xccverse/surge-icons/main/Windows.png"
+    },
+    {
+      "name": "YouTube",
+      "url": "https://raw.githubusercontent.com/xccverse/surge-icons/main/YouTube.png"
+    },
+    {
+      "name": "iQIYI",
+      "url": "https://raw.githubusercontent.com/xccverse/surge-icons/main/iQIYI.png"
+    }
+  ]
+}
